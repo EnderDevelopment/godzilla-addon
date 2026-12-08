@@ -1,0 +1,32 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "kentitans.godzilla.ambient": {
+      "category": "neutral",
+      "sounds": [
+        { "name": "sounds/mob/ravager/roar1", "volume": 1.0, "pitch": 0.7 },
+        { "name": "sounds/mob/ravager/roar2", "volume": 1.0, "pitch": 0.7 },
+        { "name": "sounds/mob/ravager/roar3", "volume": 1.0, "pitch": 0.7 }
+      ]
+    },
+    "kentitans.godzilla.hurt": {
+      "category": "neutral",
+      "sounds": [
+        { "name": "sounds/mob/ravager/hurt1", "volume": 1.0, "pitch": 0.75 },
+        { "name": "sounds/mob/ravager/hurt2", "volume": 1.0, "pitch": 0.75 }
+      ]
+    },
+    "kentitans.godzilla.death": {
+      "category": "neutral",
+      "sounds": [
+        { "name": "sounds/mob/wither/death", "volume": 1.0, "pitch": 0.7 }
+      ]
+    },
+    "kentitans.godzilla.step": {
+      "category": "neutral",
+      "sounds": [
+        { "name": "sounds/mob/ravager/roar4", "volume": 0.5, "pitch": 0.5 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "kentitans:atomic_breath",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["atomic_breath", "projectile"]
+      },
+      "minecraft:collision_box": {
+        "width": 0.5,
+        "height": 0.5
+      },
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 12,
+            "knockback": true,
+            "semirandom_diff_damage": false,
+            "destroy_on_hit": true
+          },
+          "remove_on_hit": {},
+          "particle_on_hit": {
+            "particle_type": "large_explosion",
+            "on_other_hit": true,
+            "on_projectile_hit": true
+          }
+        },
+        "power": 2.5,
+        "gravity": 0.02,
+        "uncertainty_base": 2,
+        "uncertainty_multiplier": 1,
+        "anchor": 1,
+        "offset": [0, 0.2, 0],
+        "hit_sound": "explode"
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": true
+      }
+    }
+  }
+}

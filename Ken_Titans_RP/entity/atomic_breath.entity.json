@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "kentitans:atomic_breath",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/atomic_breath"
+      },
+      "geometry": {
+        "default": "geometry.kentitans.atomic_breath"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.kentitans.godzilla.walk": {
+      "loop": true,
+      "bones": {
+        "left_leg": {
+          "rotation": ["math.cos(query.anim_time * 38.17) * 30.0 * query.modified_move_speed", 0, 0]
+        },
+        "right_leg": {
+          "rotation": ["math.cos(query.anim_time * 38.17 + 180.0) * 30.0 * query.modified_move_speed", 0, 0]
+        },
+        "left_arm": {
+          "rotation": ["math.cos(query.anim_time * 38.17 + 180.0) * 20.0 * query.modified_move_speed", 0, 0]
+        },
+        "right_arm": {
+          "rotation": ["math.cos(query.anim_time * 38.17) * 20.0 * query.modified_move_speed", 0, 0]
+        },
+        "tail": {
+          "rotation": [0, "math.sin(query.anim_time * 38.17) * 12.0", 0]
+        }
+      }
+    },
+    "animation.kentitans.godzilla.attack": {
+      "loop": true,
+      "blend_weight": 2.0,
+      "bones": {
+        "head": {
+          "rotation": ["-10.0 * variable.attack_time", 0, 0]
+        },
+        "right_arm": {
+          "rotation": ["-60.0 * variable.attack_time", "20.0 * variable.attack_time", 0]
+        },
+        "left_arm": {
+          "rotation": ["-60.0 * variable.attack_time", "-20.0 * variable.attack_time", 0]
+        }
+      }
+    }
+  }
+}
